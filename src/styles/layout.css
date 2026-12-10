@@ -966,6 +966,10 @@
     display: none;
   }
 
+  .whatsapp-float.is-contact-visible {
+    display: none;
+  }
+
   .footer__top {
     grid-template-columns: 1fr;
   }

@@ -73,18 +73,6 @@
       crossorigin
     />
 
-    <!-- Hero image preload (matches the responsive AVIF srcset in Hero.jsx).
-         Browsers without AVIF support ignore this and load WebP normally. -->
-    <link
-      rel="preload"
-      as="image"
-      type="image/avif"
-      href="/images/hero-kerala.avif"
-      imagesrcset="/images/hero-kerala-800.avif 800w, /images/hero-kerala.avif 1200w"
-      imagesizes="(max-width: 1024px) 78vw, 43vw"
-      fetchpriority="high"
-    />
-
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",

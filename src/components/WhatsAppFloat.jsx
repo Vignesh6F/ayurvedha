@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { whatsappUrl } from '../content/site.js';
 
 function WhatsAppGlyph({ size = 22 }) {
@@ -16,9 +17,22 @@ function WhatsAppGlyph({ size = 22 }) {
 }
 
 export default function WhatsAppFloat() {
+  const [contactVisible, setContactVisible] = useState(false);
+
+  useEffect(() => {
+    const contact = document.getElementById('contact');
+    if (!contact || typeof IntersectionObserver === 'undefined') return undefined;
+
+    const observer = new IntersectionObserver(([entry]) => {
+      setContactVisible(entry.isIntersecting);
+    });
+    observer.observe(contact);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <a
-      className="whatsapp-float"
+      className={`whatsapp-float ${contactVisible ? 'is-contact-visible' : ''}`.trim()}
       href={whatsappUrl()}
       target="_blank"
       rel="noreferrer"
