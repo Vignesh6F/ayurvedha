@@ -22,7 +22,7 @@ export default function Contact() {
                 A Quiet Place to <em>Begin Again</em>
               </>
             }
-            description="Find us in Kerala, or reach out from wherever you are. We are happy to answer questions before you book."
+            description="Find us in Madurai, Tamil Nadu, or reach out from wherever you are. We are happy to answer questions before you book."
             id="contact-title"
           />
         </Reveal>
@@ -36,12 +36,22 @@ export default function Contact() {
               <div>
                 <h3>Clinic address</h3>
                 <address>
-                  {clinic.address.line1}
-                  <br />
-                  {clinic.address.line2}
-                  <br />
-                  {clinic.address.city}, {clinic.address.state}{' '}
-                  {clinic.address.postalCode}
+                  {clinic.address.line1 ? (
+                    <>
+                      {clinic.address.line1}
+                      <br />
+                    </>
+                  ) : null}
+                  {clinic.address.line2 ? (
+                    <>
+                      {clinic.address.line2}
+                      <br />
+                    </>
+                  ) : null}
+                  {clinic.address.city}, {clinic.address.state}
+                  {clinic.address.postalCode
+                    ? ` ${clinic.address.postalCode}`
+                    : ''}
                   <br />
                   {clinic.address.country}
                 </address>
@@ -103,25 +113,19 @@ export default function Contact() {
                 WhatsApp
               </a>
             </div>
-
-            <p className="contact__note">
-              Contact details, opening hours and the map location are editable
-              placeholders. Update them in <code>src/content/site.js</code> before
-              publishing.
-            </p>
           </Reveal>
 
           <Reveal className="contact__map" delay={0.08}>
             <iframe
               src={clinic.map.embedUrl}
-              title="Map showing the clinic location placeholder in Kerala, India"
+              title="Map showing Iswarya Siddha Clinic in Madurai, Tamil Nadu"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
             />
             <div className="contact__map-bar">
               <div>
-                <span>Kerala, India</span>
+                <span>Iswarya Siddha Clinic</span>
                 <small>{clinic.map.label}</small>
               </div>
               <a href={clinic.map.link} target="_blank" rel="noreferrer">

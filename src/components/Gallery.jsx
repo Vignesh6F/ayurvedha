@@ -1,6 +1,5 @@
 import { useCallback, useState } from 'react';
 import { ArrowRight, Expand, Info } from 'lucide-react';
-import Picture from './Picture.jsx';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import Lightbox from './Lightbox.jsx';
@@ -29,14 +28,14 @@ export default function Gallery() {
       <div className="container">
         <Reveal>
           <SectionHeading
-            eyebrow="A sense of place"
+            eyebrow="Health awareness"
             tone="light"
             title={
               <>
-                Inside Our <em>Wellness World</em>
+                General Health <em>Information</em>
               </>
             }
-            description="Natural materials, quiet corners and the small rituals that make care feel unhurried."
+            description="Browse health infographics shared for general awareness; they do not replace professional medical advice."
             id="gallery-title"
           />
         </Reveal>
@@ -55,13 +54,13 @@ export default function Gallery() {
                 aria-label={`Open image: ${item.title}`}
                 aria-haspopup="dialog"
               >
-                <Picture
-                  name={item.image}
+                <img
+                  src={item.src}
                   alt={item.alt}
                   width={item.width}
                   height={item.height}
-                  variants={[item.thumbWidth]}
-                  sizes="(max-width: 600px) 92vw, (max-width: 1000px) 46vw, 31vw"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span className="gallery-item__veil" aria-hidden="true" />
                 <span className="gallery-item__expand" aria-hidden="true">
@@ -79,8 +78,8 @@ export default function Gallery() {
         <Reveal className="gallery__note" delay={0.1}>
           <p>
             <Info size={14} strokeWidth={1.5} aria-hidden="true" />
-            Images are illustrative references, not photographs of the clinic.
-            Replace them with verified clinic photography before launch.
+            These graphics are for general awareness and do not replace
+            professional medical advice.
           </p>
           <a className="link-arrow link-arrow--light" href="#appointment">
             Visit us by appointment

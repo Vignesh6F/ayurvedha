@@ -1,4 +1,4 @@
-# Ishwarya Siddha Clinic — Clinic Website
+# Iswarya Siddha Clinic — Clinic Website
 
 A premium, single-page clinic website for a traditional Siddha practice in
 Kerala. Built with React, Vite and Framer Motion, with a calm editorial design,

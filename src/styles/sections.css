@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ishwarya Siddha Clinic — page sections
+   Iswarya Siddha Clinic — page sections
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -22,10 +22,25 @@
   position: absolute;
   inset: 0;
   z-index: -3;
+  overflow: hidden;
+  background: var(--forest-black);
+}
+
+.hero__bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(0.78) contrast(1.05);
+}
+
+.hero__bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
   background:
-    radial-gradient(80% 75% at 82% 34%, rgba(182, 154, 98, 0.17), transparent 58%),
-    radial-gradient(70% 75% at 8% 92%, rgba(165, 182, 154, 0.14), transparent 62%),
-    radial-gradient(120% 100% at 50% 0%, #1c3d2d 0%, #142f24 46%, #0b1f17 100%);
+    linear-gradient(90deg, rgba(7, 26, 18, 0.88) 0%, rgba(7, 26, 18, 0.58) 48%, rgba(7, 26, 18, 0.35) 100%),
+    linear-gradient(0deg, rgba(7, 26, 18, 0.48), transparent 55%);
 }
 
 .hero__glow {
@@ -71,11 +86,10 @@
 
 .hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  gap: clamp(2rem, 4vw, 4.5rem);
   flex: 1;
-  width: min(100% - (var(--gutter) * 2), var(--container));
+  width: calc(100% - (var(--gutter) * 2));
   padding-block: clamp(1.5rem, 4vh, 3.5rem);
 }
 
@@ -613,7 +627,7 @@
 
 .about__image-main {
   position: relative;
-  width: 87%;
+  width: 100%;
   aspect-ratio: 5 / 6;
   overflow: hidden;
   border-radius: 2px;
@@ -633,60 +647,6 @@
   height: 100%;
   object-fit: cover;
   filter: saturate(0.9);
-}
-
-.about__mini {
-  position: absolute;
-  top: 10%;
-  right: 0;
-  width: clamp(120px, 16vw, 176px);
-  aspect-ratio: 1;
-  overflow: hidden;
-  border: 7px solid var(--ivory);
-  border-radius: 50%;
-  box-shadow: 0 26px 50px -28px rgba(20, 47, 36, 0.55);
-}
-
-.about__mini img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.about__stamp {
-  position: absolute;
-  right: 3%;
-  bottom: 0;
-  display: grid;
-  place-content: center;
-  gap: 0.15rem;
-  width: clamp(104px, 12vw, 128px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--forest);
-  color: var(--ivory);
-  text-align: center;
-  transform: rotate(-7deg);
-  box-shadow:
-    0 0 0 1px rgba(211, 186, 134, 0.55),
-    0 0 0 7px var(--ivory),
-    0 0 0 8px rgba(182, 154, 98, 0.35);
-}
-
-.about__stamp span {
-  color: rgba(247, 244, 235, 0.6);
-  font-size: 0.45rem;
-  font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-}
-
-.about__stamp strong {
-  color: var(--gold-light);
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
-  font-weight: 500;
-  line-height: 1.1;
 }
 
 .about__frame-line {
@@ -1385,7 +1345,8 @@
 
 .doctors__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 420px);
+  justify-content: center;
   gap: clamp(1.1rem, 2vw, 1.7rem);
   margin-top: clamp(2.5rem, 5vw, 4rem);
 }
@@ -3026,7 +2987,6 @@
   }
 
   .treatments__grid,
-  .doctors__grid,
   .testimonials__grid,
   .why__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -3164,26 +3124,11 @@
     letter-spacing: 0.12em;
   }
 
-  .about__mini {
-    width: 116px;
-    border-width: 5px;
-  }
-
   .about__branch {
     display: none;
   }
 
-  .about__stamp {
-    width: 96px;
-    right: 0;
-  }
-
-  .about__stamp strong {
-    font-size: 1.05rem;
-  }
-
   .treatments__grid,
-  .doctors__grid,
   .testimonials__grid,
   .why__grid,
   .wellness__grid {
@@ -3329,12 +3274,8 @@
     font-size: 0.65rem;
   }
 
-  .about__stamp {
-    display: none;
-  }
-
   .about__image-main {
-    width: 93%;
+    width: 100%;
   }
 
   .treatment-card__body,

@@ -90,7 +90,7 @@ export default function Lightbox({
                   transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                 >
                   <img
-                    src={`/images/${item.image}.webp`}
+                    src={item.src || `/images/${item.image}.webp`}
                     alt={item.alt}
                     width={item.width}
                     height={item.height}
@@ -100,7 +100,7 @@ export default function Lightbox({
                     <span className="lightbox__title">{item.title}</span>
                     <span className="lightbox__caption">{item.caption}</span>
                     <span className="lightbox__disclaimer">
-                      Illustrative image — not the clinic premises
+                      {item.disclaimer}
                     </span>
                   </figcaption>
                 </motion.figure>

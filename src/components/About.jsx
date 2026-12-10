@@ -1,5 +1,4 @@
 import { ArrowDownRight, ArrowRight, Leaf, MessagesSquare, Sprout } from 'lucide-react';
-import Picture from './Picture.jsx';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import { LeafBranch } from './Decor.jsx';
@@ -29,28 +28,14 @@ export default function About() {
         <Reveal className="about__media">
           <div className="about__media-inner">
             <div className="about__image-main">
-              <Picture
-                name="about-consultation"
-                alt="Siddha practitioner speaking with a patient at a community health camp (illustrative)"
-                width={1200}
-                height={900}
-                variants={[800]}
-                sizes="(max-width: 900px) 92vw, 46vw"
+              <img
+                src="/images/about-siddha-treatment.jpg"
+                alt="A patient receiving a traditional oil therapy in a Siddha clinic"
+                width={1488}
+                height={1057}
+                loading="lazy"
+                decoding="async"
               />
-            </div>
-            <div className="about__mini" aria-hidden="true">
-              <Picture
-                name="hero-lotus"
-                alt=""
-                width={600}
-                height={600}
-                sizes="180px"
-              />
-            </div>
-            <div className="about__stamp" aria-hidden="true">
-              <span>Rooted in</span>
-              <strong>Kerala</strong>
-              <span>Siddha</span>
             </div>
             <span className="about__frame-line" aria-hidden="true" />
           </div>

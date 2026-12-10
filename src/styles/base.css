@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ishwarya Siddha Clinic — design tokens, typography and shared primitives
+   Iswarya Siddha Clinic — design tokens, typography and shared primitives
    ========================================================================== */
 
 @font-face {
@@ -111,8 +111,7 @@
   --step-6: clamp(2.75rem, 1.9rem + 3.6vw, 4.9rem);
 
   /* Layout */
-  --container: 1280px;
-  --gutter: clamp(1.15rem, 4vw, 2.5rem);
+  --gutter: 60px;
   --header-height: 88px;
   --radius: 5px;
   --radius-lg: 10px;
@@ -241,7 +240,7 @@ address {
    -------------------------------------------------------------------------- */
 
 .container {
-  width: min(100% - (var(--gutter) * 2), var(--container));
+  width: calc(100% - (var(--gutter) * 2));
   margin-inline: auto;
 }
 
@@ -862,6 +861,10 @@ address {
 }
 
 @media (max-width: 720px) {
+  :root {
+    --gutter: clamp(24px, 7.5vw, 60px);
+  }
+
   .form-grid {
     grid-template-columns: 1fr;
   }

@@ -73,8 +73,6 @@ export default function Footer() {
             <p className="footer__contact-line">
               <MapPin size={15} strokeWidth={1.4} aria-hidden="true" />
               <span>
-                {clinic.address.line1}
-                <br />
                 {clinic.address.city}, {clinic.address.state}
                 <br />
                 {clinic.address.country}

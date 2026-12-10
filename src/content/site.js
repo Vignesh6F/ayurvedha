@@ -1,23 +1,22 @@
 /**
  * Central clinic information.
  *
- * ⚠️ PLACEHOLDERS: The address, phone, email, opening hours, map and social
- * links below are intentionally placeholders. Replace them with verified
- * clinic details before publishing. Nothing in this file should be treated
- * as a verified clinic record yet.
+ * The supplied map location identifies the clinic in Madurai. Confirm the
+ * full street address, contact details, opening hours and social links before
+ * publishing.
  */
 export const clinic = {
-  name: 'Ishwarya Siddha Clinic',
-  legalName: 'Ishwarya Siddha Clinic',
+  name: 'Iswarya Siddha Clinic',
+  legalName: 'Iswarya Siddha Clinic',
   tagline: 'Traditional Siddha Care',
   description:
     'A calm, considered space for traditional Siddha consultations, herbal care and everyday wellbeing — guided by a whole-person approach to health.',
   address: {
-    line1: '[Building / street — add clinic address]',
-    line2: '[Area / landmark]',
-    city: '[City]',
-    state: 'Kerala',
-    postalCode: '[PIN]',
+    line1: '',
+    line2: '',
+    city: 'Madurai',
+    state: 'Tamil Nadu',
+    postalCode: '',
     country: 'India',
   },
   phoneDisplay: '+91 00000 00000',
@@ -25,16 +24,17 @@ export const clinic = {
   email: 'hello@ishwaryasiddha.example',
   whatsappNumber: '910000000000',
   whatsappMessage:
-    'Namaste, I would like to enquire about a Siddha consultation at Ishwarya Siddha Clinic.',
+    'Namaste, I would like to enquire about a Siddha consultation at Iswarya Siddha Clinic.',
   hours: [
     { days: 'Monday – Friday', time: '9:00 am – 6:00 pm' },
     { days: 'Saturday', time: '9:00 am – 4:00 pm' },
     { days: 'Sunday', time: 'By appointment' },
   ],
   map: {
-    embedUrl: 'https://www.google.com/maps?q=Kerala,India&output=embed',
-    link: 'https://www.google.com/maps/search/?api=1&query=Kerala%2CIndia',
-    label: 'Kerala, India — map location is a placeholder',
+    embedUrl:
+      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.8652132132966!2d78.1435346!3d9.945170899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c500463d6fdf%3A0x8f09eff59fa9ca2e!2sISWARYA%20SIDDHA%20CLINIC%20(Azoospermia%20PCOD%20Skin%20disease%20kidney%20stone%20specialist%20and%20all%20general)!5e0!3m2!1sen!2sin!4v1796895411966!5m2!1sen!2sin',
+    link: 'https://www.google.com/maps/search/?api=1&query=9.9451709%2C78.1435346',
+    label: 'Madurai, Tamil Nadu',
   },
   social: [
     { label: 'Instagram', href: 'https://www.instagram.com/', icon: 'instagram' },
@@ -46,7 +46,7 @@ export const clinic = {
   disclaimer:
     'Siddha care offered here is complementary and is not a substitute for medical diagnosis, emergency care or treatment for any condition. Always consult a qualified medical professional for health concerns.',
   placeholderNote:
-    'Clinic contact details, practitioner profiles, reviews and photographs are placeholders for development and must be verified before launch.',
+    'Clinic contact details, practitioner profiles, reviews and photographs must be verified before launch.',
 };
 
 export const navLinks = [
@@ -81,7 +81,7 @@ export function formattedAddress() {
 }
 
 export const clinicMeta = {
-  title: 'Ishwarya Siddha Clinic | Traditional Siddha Care in Kerala',
+  title: 'Iswarya Siddha Clinic | Traditional Siddha Care in Madurai, Tamil Nadu',
   description:
-    'Ishwarya Siddha Clinic offers personalised Siddha consultations and traditional care for a wide range of health concerns, with a calm, whole-person approach.',
+    'Iswarya Siddha Clinic offers personalised Siddha consultations and traditional care for a wide range of health concerns, with a calm, whole-person approach.',
 };

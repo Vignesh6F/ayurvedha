@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { ArrowRight, ArrowUpRight, Info } from 'lucide-react';
-import Picture from './Picture.jsx';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import Modal from './Modal.jsx';
@@ -45,18 +44,16 @@ export default function Doctors() {
             >
               <article className="doctor-card">
                 <div className="doctor-card__media">
-                  <Picture
-                    name={doctor.image}
+                  <img
+                    src={doctor.imageSrc}
                     alt={doctor.imageAlt}
-                    width={800}
-                    height={1000}
-                    sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 30vw"
+                    width={2560}
+                    height={1706}
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span className="doctor-card__veil" aria-hidden="true" />
-                  <span className="sample-chip">
-                    <Info size={11} strokeWidth={1.7} aria-hidden="true" />
-                    Sample profile
-                  </span>
+                  
                 </div>
                 <div className="doctor-card__body">
                   <h3>{doctor.name}</h3>
@@ -108,13 +105,13 @@ export default function Doctors() {
         {active ? (
           <div className="doctor-modal__grid">
             <div className="doctor-modal__media">
-              <Picture
-                name={active.image}
+              <img
+                src={active.imageSrc}
                 alt={active.imageAlt}
-                width={800}
-                height={1000}
-                sizes="(max-width: 760px) 92vw, 36vw"
                 loading="eager"
+                decoding="async"
+                width={2560}
+                height={1706}
               />
               <span className="doctor-modal__chip">Sample profile</span>
             </div>
