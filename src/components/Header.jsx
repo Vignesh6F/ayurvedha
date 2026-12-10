@@ -1,10 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowRight, Menu, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
 import Logo from './Logo.jsx';
 import SocialIcon from './SocialIcon.jsx';
 import { clinic, navLinks, sectionIds } from '../content/site.js';
+import { treatments } from '../content/treatments.js';
 import { useScrollSpy } from '../hooks/useScrollSpy.js';
 import { useLockBodyScroll } from '../hooks/useLockBodyScroll.js';
 import { useFocusTrap } from '../hooks/useFocusTrap.js';
@@ -82,15 +83,37 @@ export default function Header() {
               {navLinks.map((link) => {
                 const isActive = isHome && activeId === link.id;
                 return (
-                  <li key={link.id}>
+                  <li
+                    key={link.id}
+                    className={link.id === 'treatments' ? 'site-nav__item site-nav__item--dropdown' : 'site-nav__item'}
+                  >
                     <a
                       className={`site-nav__link ${isActive ? 'is-active' : ''}`.trim()}
                       href={link.id === 'home' ? '/' : `#${link.id}`}
                       aria-current={isActive ? 'location' : undefined}
+                      aria-haspopup={link.id === 'treatments' ? 'true' : undefined}
                       onClick={(event) => goToSection(event, link.id)}
                     >
                       {link.label}
+                      {link.id === 'treatments' ? (
+                        <ChevronDown className="site-nav__chevron" size={12} aria-hidden="true" />
+                      ) : null}
                     </a>
+                    {link.id === 'treatments' ? (
+                      <div className="site-nav__dropdown">
+                        <div className="site-nav__dropdown-grid">
+                          {treatments.map((treatment) => (
+                            <a
+                              key={treatment.slug}
+                              href={`#${link.id}`}
+                              onClick={(event) => goToSection(event, link.id)}
+                            >
+                              {treatment.name}
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    ) : null}
                   </li>
                 );
               })}
@@ -149,7 +172,10 @@ export default function Header() {
               <nav className="mobile-menu__nav" aria-label="Mobile navigation">
                 <ul>
                   {navLinks.map((link, index) => (
-                    <li key={link.id}>
+                    <li
+                      key={link.id}
+                      className={link.id === 'treatments' ? 'mobile-menu__item mobile-menu__item--dropdown' : 'mobile-menu__item'}
+                    >
                       <a
                         href={link.id === 'home' ? '/' : `#${link.id}`}
                         onClick={(event) => goToSection(event, link.id)}
@@ -160,6 +186,20 @@ export default function Header() {
                         <span>{link.label}</span>
                         <ArrowRight size={18} aria-hidden="true" />
                       </a>
+                      {link.id === 'treatments' ? (
+                        <ul className="mobile-menu__submenu" aria-label="Treatment menu">
+                          {treatments.map((treatment) => (
+                            <li key={treatment.slug}>
+                              <a
+                                href="#treatments"
+                                onClick={(event) => goToSection(event, 'treatments')}
+                              >
+                                {treatment.name}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
                     </li>
                   ))}
                 </ul>
@@ -177,7 +217,11 @@ export default function Header() {
                 <div className="mobile-menu__contact">
                   <p>{clinic.phoneDisplay}</p>
                   <p>{clinic.email}</p>
-                  <p>{clinic.address.state}, India</p>
+                  <p>
+                    {clinic.address.line1}, {clinic.address.line2}
+                    <br />
+                    {clinic.address.city} - {clinic.address.postalCode}
+                  </p>
                 </div>
                 <div className="mobile-menu__socials">
                   {clinic.social.map((social) => (

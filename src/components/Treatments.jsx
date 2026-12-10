@@ -45,25 +45,37 @@ export default function Treatments() {
               delay={(index % 4) * 0.04}
             >
               <article className="condition-card">
-                <div className="condition-card__top">
-                  <span className="condition-card__index" aria-hidden="true">
-                    {treatment.number}
-                  </span>
-                  <span className="condition-card__category">
-                    {treatment.category}
-                  </span>
+                <div className="condition-card__content">
+                  <div className="condition-card__top">
+                    <span className="condition-card__index" aria-hidden="true">
+                      {treatment.number}
+                    </span>
+                    <span className="condition-card__category">
+                      {treatment.category}
+                    </span>
+                  </div>
+                  <h3>{treatment.name}</h3>
+                  <p>{treatment.summary}</p>
+                  <button
+                    type="button"
+                    className="condition-card__link"
+                    onClick={() => setActive(treatment)}
+                    aria-label={`View details for ${treatment.name}`}
+                  >
+                    Read More
+                    <ArrowUpRight size={15} aria-hidden="true" />
+                  </button>
                 </div>
-                <h3>{treatment.name}</h3>
-                <p>{treatment.summary}</p>
-                <button
-                  type="button"
-                  className="condition-card__link"
-                  onClick={() => setActive(treatment)}
-                  aria-label={`View details for ${treatment.name}`}
-                >
-                  View Details
-                  <ArrowUpRight size={15} aria-hidden="true" />
-                </button>
+                <div className="condition-card__image">
+                  {treatment.image ? (
+                    <img
+                      src={treatment.image}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : null}
+                </div>
               </article>
             </Reveal>
           ))}

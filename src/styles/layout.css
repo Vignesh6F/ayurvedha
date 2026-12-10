@@ -186,6 +186,81 @@
   transform: translate(-50%, 0);
 }
 
+.site-nav__item--dropdown {
+  position: relative;
+  padding-block: 0.75rem;
+}
+
+.site-nav__link {
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.site-nav__item--dropdown > .site-nav__link {
+  display: flex;
+}
+
+.site-nav__chevron {
+  transition: transform 0.25s var(--ease);
+}
+
+.site-nav__item--dropdown:hover .site-nav__chevron,
+.site-nav__item--dropdown:focus-within .site-nav__chevron {
+  transform: rotate(180deg);
+}
+
+.site-nav__dropdown {
+  position: absolute;
+  top: calc(100% - 0.1rem);
+  left: 50%;
+  width: min(620px, 70vw);
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 1rem;
+  border: 1px solid rgba(182, 154, 98, 0.22);
+  border-radius: 4px;
+  background: rgba(16, 48, 39, 0.98);
+  box-shadow: 0 18px 40px rgba(7, 24, 18, 0.32);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 8px);
+  transition:
+    opacity 0.22s var(--ease),
+    visibility 0.22s var(--ease),
+    transform 0.22s var(--ease);
+  z-index: 20;
+}
+
+.site-nav__item--dropdown:hover .site-nav__dropdown,
+.site-nav__item--dropdown:focus-within .site-nav__dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.site-nav__dropdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem 0.75rem;
+}
+
+.site-nav__dropdown-grid a {
+  padding: 0.55rem 0.65rem;
+  border-radius: 3px;
+  color: rgba(247, 244, 235, 0.82);
+  font-size: 0.72rem;
+  line-height: 1.35;
+  transition:
+    color 0.2s var(--ease),
+    background-color 0.2s var(--ease);
+}
+
+.site-nav__dropdown-grid a:hover,
+.site-nav__dropdown-grid a:focus-visible {
+  color: var(--gold-light);
+  background: rgba(247, 244, 235, 0.08);
+}
+
 .site-header__actions {
   display: flex;
   align-items: center;
@@ -317,6 +392,31 @@
   margin-left: auto;
   color: var(--gold);
   opacity: 0.6;
+}
+
+.mobile-menu__submenu {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  margin: 0 0 0.8rem;
+  padding: 0.5rem;
+  border: 1px solid rgba(247, 244, 235, 0.1);
+  border-radius: 3px;
+}
+
+.mobile-menu__submenu li {
+  border: 0 !important;
+}
+
+.mobile-menu__submenu a {
+  display: block;
+  padding: 0.55rem 0.65rem;
+  color: rgba(247, 244, 235, 0.72);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  line-height: 1.35;
 }
 
 .mobile-menu__index {

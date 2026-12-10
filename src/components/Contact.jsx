@@ -65,7 +65,6 @@ export default function Contact() {
               <div>
                 <h3>Call us</h3>
                 <a href={`tel:${clinic.phoneHref}`}>{clinic.phoneDisplay}</a>
-                <p className="contact__hint">Phone number is a placeholder.</p>
               </div>
             </div>
 
@@ -94,7 +93,6 @@ export default function Contact() {
                     </div>
                   ))}
                 </dl>
-                <p className="contact__hint">Hours are placeholders — confirm before publishing.</p>
               </div>
             </div>
 

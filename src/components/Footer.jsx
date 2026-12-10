@@ -73,9 +73,13 @@ export default function Footer() {
             <p className="footer__contact-line">
               <MapPin size={15} strokeWidth={1.4} aria-hidden="true" />
               <span>
+                {clinic.address.line1}
+                <br />
+                {clinic.address.line2}
+                <br />
                 {clinic.address.city}, {clinic.address.state}
                 <br />
-                {clinic.address.country}
+                {clinic.address.postalCode}, {clinic.address.country}
               </span>
             </p>
             <p className="footer__contact-line">
@@ -88,7 +92,7 @@ export default function Footer() {
             </p>
             <p className="footer__contact-line">
               <Clock3 size={15} strokeWidth={1.4} aria-hidden="true" />
-              <span>Mon–Sat, by appointment</span>
+              <span>Mon–Sat: 10 am–2 pm, 5 pm–9 pm</span>
             </p>
             <Link className="footer__cta" to="/#appointment">
               Book an appointment

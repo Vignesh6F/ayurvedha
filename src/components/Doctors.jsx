@@ -113,7 +113,7 @@ export default function Doctors() {
                 width={2560}
                 height={1706}
               />
-              <span className="doctor-modal__chip">Sample profile</span>
+              {/* <span className="doctor-modal__chip">Sample profile</span> */}
             </div>
             <div className="doctor-modal__body">
               <p className="eyebrow">Practitioner profile</p>

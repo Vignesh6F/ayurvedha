@@ -6,8 +6,8 @@
 export const doctors = [
   {
     slug: 'iswarya',
-    name: 'Dr. Iswarya',
-    qualification: 'BSMS · Siddha',
+    name: 'Dr. P. Iswarya Devi',
+    qualification: 'M.D. (Siddha), DPK',
     specialisation: 'Siddha wellness & lifestyle',
     experience: 'Experience to be verified',
     imageSrc: '/gallery-images/doctor-image.jpeg',

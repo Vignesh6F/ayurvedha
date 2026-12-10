@@ -36,7 +36,7 @@ export default function WhatsAppFloat() {
       href={whatsappUrl()}
       target="_blank"
       rel="noreferrer"
-      aria-label="Chat with the clinic on WhatsApp (placeholder number)"
+      aria-label="Chat with the clinic on WhatsApp"
     >
       <span className="whatsapp-float__icon">
         <WhatsAppGlyph />
