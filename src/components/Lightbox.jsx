@@ -89,13 +89,23 @@ export default function Lightbox({
                   exit={reduce ? undefined : { opacity: 0, scale: 0.99 }}
                   transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                 >
-                  <img
-                    src={item.src || `/images/${item.image}.webp`}
-                    alt={item.alt}
-                    width={item.width}
-                    height={item.height}
-                    decoding="async"
-                  />
+                  {item.type === 'video' ? (
+                    <video
+                      src={item.src}
+                      aria-label={item.alt}
+                      controls
+                      playsInline
+                      preload="metadata"
+                    />
+                  ) : (
+                    <img
+                      src={item.src || `/images/${item.image}.webp`}
+                      alt={item.alt}
+                      width={item.width}
+                      height={item.height}
+                      decoding="async"
+                    />
+                  )}
                   <figcaption>
                     <span className="lightbox__title">{item.title}</span>
                     <span className="lightbox__caption">{item.caption}</span>

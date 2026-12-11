@@ -53,8 +53,8 @@ export const navLinks = [
   { id: 'about', label: 'About Us' },
   { id: 'treatments', label: 'Treatments' },
   { id: 'doctors', label: 'Our Doctors' },
-  { id: 'wellness', label: 'Wellness' },
   { id: 'gallery', label: 'Gallery' },
+  { id: 'reports', label: 'Reports' },
   { id: 'contact', label: 'Contact' },
 ];
 

@@ -101,7 +101,7 @@ export default function About() {
           </Reveal>
 
           <Reveal delay={0.26}>
-            <a className="link-arrow" href="#wellness">
+            <a className="link-arrow" href="#treatments">
               Learn more about the wisdom of Siddha
               <ArrowRight size={16} aria-hidden="true" />
             </a>

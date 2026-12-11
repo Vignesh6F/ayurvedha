@@ -49,7 +49,6 @@ export default function Header() {
     const element = document.getElementById(id);
     if (!element) return;
     element.scrollIntoView({ behavior: scrollBehavior, block: 'start' });
-    window.history.replaceState(null, '', id === 'home' ? '/' : `#${id}`);
   };
 
   const goHome = (event) => {

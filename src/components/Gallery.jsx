@@ -28,14 +28,14 @@ export default function Gallery() {
       <div className="container">
         <Reveal>
           <SectionHeading
-            eyebrow="Health awareness"
+            eyebrow="Clinic gallery"
             tone="light"
             title={
               <>
-                General Health <em>Information</em>
+                A Glimpse of <em>Our Clinic</em>
               </>
             }
-            description="Browse health infographics shared for general awareness; they do not replace professional medical advice."
+            description="Explore photographs shared by the clinic."
             id="gallery-title"
           />
         </Reveal>
@@ -54,14 +54,25 @@ export default function Gallery() {
                 aria-label={`Open image: ${item.title}`}
                 aria-haspopup="dialog"
               >
-                <img
-                  src={item.src}
-                  alt={item.alt}
-                  width={item.width}
-                  height={item.height}
-                  loading="lazy"
-                  decoding="async"
-                />
+                {item.type === 'video' ? (
+                  <video
+                    src={item.src}
+                    preload="metadata"
+                    muted
+                    playsInline
+                    aria-hidden="true"
+                    tabIndex={-1}
+                  />
+                ) : (
+                  <img
+                    src={item.src}
+                    alt={item.alt}
+                    width={item.width}
+                    height={item.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
                 <span className="gallery-item__veil" aria-hidden="true" />
                 <span className="gallery-item__expand" aria-hidden="true">
                   <Expand size={16} strokeWidth={1.4} />
@@ -78,8 +89,7 @@ export default function Gallery() {
         <Reveal className="gallery__note" delay={0.1}>
           <p>
             <Info size={14} strokeWidth={1.5} aria-hidden="true" />
-            These graphics are for general awareness and do not replace
-            professional medical advice.
+            Photos shared by the clinic.
           </p>
           <a className="link-arrow link-arrow--light" href="#appointment">
             Visit us by appointment

@@ -3,8 +3,8 @@ import About from '../components/About.jsx';
 import Treatments from '../components/Treatments.jsx';
 import WhyChooseUs from '../components/WhyChooseUs.jsx';
 import Doctors from '../components/Doctors.jsx';
-import Wellness from '../components/Wellness.jsx';
 import Gallery from '../components/Gallery.jsx';
+import Reports from '../components/Reports.jsx';
 import Testimonials from '../components/Testimonials.jsx';
 import Appointment from '../components/Appointment.jsx';
 import Contact from '../components/Contact.jsx';
@@ -21,8 +21,8 @@ export default function Home() {
       <Treatments />
       <WhyChooseUs />
       <Doctors />
-      <Wellness />
       <Gallery />
+      <Reports />
       <Testimonials />
       <Appointment />
       <Contact />

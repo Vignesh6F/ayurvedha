@@ -22,6 +22,7 @@ const conditions = [
   {
     slug: 'infertility-treatment',
     name: 'Infertility Treatment',
+    image: '/images/infertility-treatment.jpg',
     category: 'Reproductive health',
     summary:
       'Supportive Siddha care for couples navigating fertility concerns, alongside medical assessment.',
@@ -33,6 +34,7 @@ const conditions = [
   {
     slug: 'azoospermia-low-sperm-count',
     name: 'Azoospermia & Low Sperm Count',
+    image: '/images/azoospermia.jpeg',
     category: "Men's reproductive health",
     summary:
       'A considered consultation for male fertility concerns, with lifestyle and herbal support.',
@@ -44,6 +46,7 @@ const conditions = [
   {
     slug: 'impotence-loss-of-libido',
     name: 'Impotence / Loss of Libido',
+    image: '/images/impotence.webp',
     category: "Men's health",
     summary:
       'Private, respectful support for concerns around desire, confidence and sexual wellbeing.',
@@ -55,6 +58,7 @@ const conditions = [
   {
     slug: 'pcod',
     name: 'PCOD',
+    image: '/images/pcod.jpg',
     category: "Women's health",
     summary:
       'Whole-person support for polycystic ovarian disease, focused on routine, metabolism and wellbeing.',
@@ -66,6 +70,7 @@ const conditions = [
   {
     slug: 'diabetes',
     name: 'Diabetes',
+    image: '/images/diabetes.webp',
     category: 'Metabolic health',
     summary:
       'Supportive care for people managing diabetes, with a focus on routine and lifestyle.',
@@ -77,6 +82,7 @@ const conditions = [
   {
     slug: 'hypertension',
     name: 'Hypertension',
+    image: '/images/hypertension.webp',
     category: 'Heart & metabolic health',
     summary:
       'Calm, consistent support for blood pressure management alongside medical care.',
@@ -88,6 +94,7 @@ const conditions = [
   {
     slug: 'sinusitis',
     name: 'Sinusitis',
+    image: '/images/sinusitis.webp',
     category: 'ENT & respiratory',
     summary: 'Traditional support for recurring sinus congestion and discomfort.',
     description:
@@ -98,6 +105,7 @@ const conditions = [
   {
     slug: 'psoriasis',
     name: 'Psoriasis',
+    image: '/images/psoriasis.jpg',
     category: 'Skin health',
     summary:
       'Supportive skin care for psoriasis, with attention to triggers and general wellbeing.',
@@ -109,6 +117,7 @@ const conditions = [
   {
     slug: 'knee-pain',
     name: 'Knee Pain',
+    image: '/images/knee-pain.jpg',
     category: 'Musculoskeletal',
     summary:
       'Traditional care for knee discomfort, focused on movement, strength and daily function.',
@@ -120,6 +129,7 @@ const conditions = [
   {
     slug: 'asthma-wheezing',
     name: 'Asthma / Wheezing',
+    image: '/images/asthma-wheezing.jpg',
     category: 'Respiratory',
     summary:
       'Supportive care for asthma and wheezing, alongside prescribed medical treatment.',
@@ -131,6 +141,7 @@ const conditions = [
   {
     slug: 'cervical-lumbar-spondylosis',
     name: 'Cervical / Lumbar Spondylosis',
+    image: '/images/cervical-lumbar-spondylosis.jpg',
     category: 'Spine & joints',
     summary:
       'Gentle support for neck and lower-back spondylosis, focused on movement and comfort.',
@@ -142,6 +153,7 @@ const conditions = [
   {
     slug: 'osteoarthritis',
     name: 'Osteoarthritis',
+    image: '/images/osteoarthritis.webp',
     category: 'Joint health',
     summary:
       'Supportive joint care for osteoarthritis, with a focus on movement and daily comfort.',
@@ -153,6 +165,7 @@ const conditions = [
   {
     slug: 'piles-fistula',
     name: 'Piles / Fistula',
+    image: '/images/piles-fistula.png',
     category: 'Digestive & anal health',
     summary:
       'Respectful support for piles and fistula concerns, alongside surgical and medical advice.',
@@ -164,6 +177,7 @@ const conditions = [
   {
     slug: 'liver-diseases',
     name: 'Liver Diseases',
+    image: '/images/liver-diseases.jpg',
     category: 'Liver & digestive',
     summary:
       'Supportive care for liver health, always alongside medical diagnosis and monitoring.',
@@ -175,6 +189,7 @@ const conditions = [
   {
     slug: 'thyroid-disorder',
     name: 'Thyroid Disorder',
+    image: '/images/thyroid-disorder.jpg',
     category: 'Hormonal health',
     summary:
       'Whole-person support for thyroid concerns, alongside endocrine diagnosis and treatment.',
@@ -186,6 +201,7 @@ const conditions = [
   {
     slug: 'uterine-fibroids',
     name: 'Uterine Fibroids',
+    image: '/images/uterine-fibroids.avif',
     category: "Women's health",
     summary:
       'Supportive care for uterine fibroids, alongside gynaecological assessment.',
@@ -197,6 +213,7 @@ const conditions = [
   {
     slug: 'migraine',
     name: 'Migraine',
+    image: '/images/migraine.webp',
     category: 'Neurological & lifestyle',
     summary:
       'Support for migraine patterns, with attention to triggers, sleep and stress.',
@@ -208,6 +225,7 @@ const conditions = [
   {
     slug: 'allergy-urticaria',
     name: 'Allergy / Urticaria',
+    image: '/images/allergy-urticaria.jpg',
     category: 'Immune & skin',
     summary:
       'Support for recurring allergies and hives, with attention to triggers and skin comfort.',
@@ -219,6 +237,7 @@ const conditions = [
   {
     slug: 'eczema',
     name: 'Eczema',
+    image: '/images/eczema.jpg',
     category: 'Skin health',
     summary:
       'Gentle support for eczema-prone skin, focused on barrier care and triggers.',
@@ -230,6 +249,7 @@ const conditions = [
   {
     slug: 'kidney-stones',
     name: 'Kidney Stones',
+    image: '/images/kidney-stones.jpg',
     category: 'Urinary health',
     summary:
       'Supportive care for kidney stone concerns, alongside urological assessment.',
@@ -241,6 +261,7 @@ const conditions = [
   {
     slug: 'obesity',
     name: 'Obesity',
+    image: '/images/obesity.webp',
     category: 'Metabolic & lifestyle',
     summary: 'Practical, supportive care for weight and metabolic wellbeing.',
     description:
@@ -251,6 +272,7 @@ const conditions = [
   {
     slug: 'gastric-disorders',
     name: 'Gastric Disorders',
+    image: '/images/gastric-disorders.webp',
     category: 'Digestive health',
     summary:
       'Traditional support for digestive discomfort, acidity and irregular digestion.',
@@ -262,6 +284,7 @@ const conditions = [
   {
     slug: 'varicose-veins',
     name: 'Varicose Veins',
+    image: '/images/varicose-veins.jpg',
     category: 'Vascular health',
     summary:
       'Supportive care for varicose veins, with attention to circulation and daily comfort.',
@@ -273,6 +296,7 @@ const conditions = [
   {
     slug: 'hair-fall',
     name: 'Hair Fall',
+    image: '/images/hair-fall.webp',
     category: 'Hair & scalp',
     summary:
       'Support for hair fall, with attention to scalp health, nutrition and stress.',
@@ -284,6 +308,7 @@ const conditions = [
   {
     slug: 'acne',
     name: 'Acne',
+    image: '/images/acne.webp',
     category: 'Skin health',
     summary:
       'Gentle support for acne-prone skin, focused on routine and skin comfort.',
