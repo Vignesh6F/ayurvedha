@@ -18,7 +18,7 @@ const numberedCases = (folder, count) =>
     );
   });
 
-export const reports = [
+export const successStories = [
   {
     id: 'adenomyosis',
     title: 'Adenomyosis',
@@ -82,3 +82,5 @@ export const reports = [
     cases: numberedCases('sperm count', 1),
   },
 ];
+
+export const reports = successStories;

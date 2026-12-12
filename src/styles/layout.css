@@ -34,7 +34,7 @@
 
 .logo__name {
   font-family: var(--font-serif);
-  font-size: 1.36rem;
+  font-size: 1.64rem;
   font-weight: 500;
   letter-spacing: 0.025em;
   line-height: 1;
@@ -43,7 +43,7 @@
 .logo__tagline {
   color: var(--sage);
   font-family: var(--font-sans);
-  font-size: 0.44rem;
+  font-size: 0.64rem;
   font-weight: 500;
   letter-spacing: 0.26em;
   line-height: 1;

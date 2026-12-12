@@ -38,7 +38,7 @@ const sections = [
   {
     heading: 'Contact us',
     paragraphs: [
-      `For privacy questions, contact the clinic at ${clinic.email} or ${clinic.phoneDisplay}. These contact details are placeholders and must be replaced before launch.`,
+      `For privacy questions, contact the clinic at ${clinic.email} or ${clinic.phoneDisplay}.`,
     ],
   },
 ];

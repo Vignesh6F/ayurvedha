@@ -6,9 +6,9 @@
  * publishing.
  */
 export const clinic = {
-  name: 'Iswarya Siddha Clinic',
+  name: 'Iswarya',
   legalName: 'Iswarya Siddha Clinic',
-  tagline: 'Traditional Siddha Care',
+  tagline: 'Siddha Clinic',
   description:
     'A calm, considered space for traditional Siddha consultations, herbal care and everyday wellbeing — guided by a whole-person approach to health.',
   address: {
@@ -21,7 +21,7 @@ export const clinic = {
   },
   phoneDisplay: '+91 99941 05509',
   phoneHref: '+919994105509',
-  email: 'hello@ishwaryasiddha.example',
+  email: 'iswaryamd@gmail.com',
   whatsappNumber: '919994105509',
   whatsappMessage:
     'Namaste, I would like to enquire about a Siddha consultation at Iswarya Siddha Clinic.',
@@ -35,12 +35,12 @@ export const clinic = {
     link: 'https://www.google.com/maps/search/?api=1&query=9.9451709%2C78.1435346',
     label: '58, Alagarkovil Main Road, K. Pudur, Madurai',
   },
-  social: [
-    { label: 'Instagram', href: 'https://www.instagram.com/', icon: 'instagram' },
-    { label: 'Facebook', href: 'https://www.facebook.com/', icon: 'facebook' },
-    { label: 'YouTube', href: 'https://www.youtube.com/', icon: 'youtube' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
-  ],
+  // social: [
+  //   { label: 'Instagram', href: 'https://www.instagram.com/', icon: 'instagram' },
+  //   { label: 'Facebook', href: 'https://www.facebook.com/', icon: 'facebook' },
+  //   { label: 'YouTube', href: 'https://www.youtube.com/', icon: 'youtube' },
+  //   { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
+  // ],
   url: 'https://ishwaryasiddha.example',
   disclaimer:
     'Siddha care offered here is complementary and is not a substitute for medical diagnosis, emergency care or treatment for any condition. Always consult a qualified medical professional for health concerns.',
@@ -54,7 +54,7 @@ export const navLinks = [
   { id: 'treatments', label: 'Treatments' },
   { id: 'doctors', label: 'Our Doctors' },
   { id: 'gallery', label: 'Gallery' },
-  { id: 'reports', label: 'Reports' },
+  { id: 'success-stories', label: 'Success Stories' },
   { id: 'contact', label: 'Contact' },
 ];
 

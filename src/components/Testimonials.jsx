@@ -75,13 +75,6 @@ export default function Testimonials() {
           ))}
         </div>
 
-        <Reveal className="testimonials__note" delay={0.1}>
-          <p>
-            Reviews shown are sample content for design purposes and are not
-            genuine patient testimonials. Publish only verified, consent-based
-            reviews.
-          </p>
-        </Reveal>
       </div>
     </section>
   );

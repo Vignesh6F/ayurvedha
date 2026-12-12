@@ -92,6 +92,30 @@ const conditions = [
     note: 'Hypertension requires medical monitoring. Do not stop prescribed medication; seek urgent care for very high readings or chest pain.',
   },
   {
+    slug: 'prostate-enlargement-bph',
+    name: 'Prostate Enlargement / BPH',
+    image: '/images/prostate-enlargement-bph.webp',
+    category: "Men's urinary health",
+    summary:
+      'Supportive care for prostate enlargement concerns, alongside urological assessment.',
+    description:
+      'Benign prostate enlargement can affect urination and needs proper medical evaluation. Siddha care may support general wellbeing through hydration, diet, routine and traditional practices, while a urologist assesses urinary function and determines whether monitoring or treatment is needed.',
+    focus: 'Urinary comfort · Hydration · Lifestyle',
+    note: 'Seek prompt medical care for inability to urinate, fever, blood in urine or severe lower-abdominal pain. Do not delay urological assessment.',
+  },
+  {
+    slug: 'sciatica',
+    name: 'Sciatica',
+    image: '/images/sciatica.jpeg',
+    category: 'Nerve & musculoskeletal health',
+    summary:
+      'Supportive care for sciatic nerve discomfort, movement and back health.',
+    description:
+      'Sciatica refers to pain or altered sensation travelling along the sciatic nerve and can have several causes. Siddha care may include gentle movement guidance, supportive routines and external therapies, alongside physiotherapy or medical assessment when needed.',
+    focus: 'Nerve comfort · Movement · Back support',
+    note: 'Seek urgent care for weakness, loss of sensation, loss of bladder or bowel control, or rapidly worsening leg pain.',
+  },
+  {
     slug: 'sinusitis',
     name: 'Sinusitis',
     image: '/images/sinusitis.webp',

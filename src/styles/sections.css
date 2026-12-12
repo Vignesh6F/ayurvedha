@@ -1401,7 +1401,7 @@
 
 .doctor-card__media {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2560 / 1706;
   overflow: hidden;
   background: var(--ivory-deep);
 }
@@ -1409,7 +1409,7 @@
 .doctor-card__media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   filter: saturate(0.86);
   transition:
     transform 1.1s var(--ease),
@@ -1417,7 +1417,6 @@
 }
 
 .doctor-card:hover .doctor-card__media img {
-  transform: scale(1.04);
   filter: saturate(1);
 }
 
@@ -1550,7 +1549,7 @@
 
 .doctor-modal__media {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 2560 / 1706;
   overflow: hidden;
   border-radius: 2px;
   background: var(--ivory-deep);
@@ -1559,7 +1558,7 @@
 .doctor-modal__media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .doctor-modal__chip {
@@ -2144,7 +2143,7 @@
   color: var(--gold);
 }
 
-/* Patient reports */
+/* Patient success stories */
 
 .reports {
   background:
@@ -3300,9 +3299,12 @@
     columns: 1;
   }
 
-  .treatment-card__media,
-  .doctor-card__media {
+  .treatment-card__media {
     aspect-ratio: 5 / 4;
+  }
+
+  .doctor-card__media {
+    aspect-ratio: 2560 / 1706;
   }
 
   .treatment-card:hover,
@@ -3321,9 +3323,12 @@
     gap: 1.25rem;
   }
 
-  .treatment-modal__media,
-  .doctor-modal__media {
+  .treatment-modal__media {
     aspect-ratio: 16 / 10;
+  }
+
+  .doctor-modal__media {
+    aspect-ratio: 2560 / 1706;
   }
 
   .article-modal__media {

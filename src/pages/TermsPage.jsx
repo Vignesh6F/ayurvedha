@@ -44,7 +44,7 @@ const sections = [
   {
     heading: 'Contact',
     paragraphs: [
-      `Questions about these terms can be sent to ${clinic.email}. This email address is a placeholder and must be replaced with a verified clinic contact before launch.`,
+      `Questions about these terms can be sent to ${clinic.email}.`,
     ],
   },
 ];

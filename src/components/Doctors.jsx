@@ -84,15 +84,6 @@ export default function Doctors() {
             </Reveal>
           ))}
         </div>
-
-        <Reveal className="doctors__note" delay={0.1}>
-          <p>
-            <Info size={14} strokeWidth={1.5} aria-hidden="true" />
-            Practitioner names, qualifications, experience and photographs are
-            sample placeholders. Replace them with verified clinic profiles
-            before publishing.
-          </p>
-        </Reveal>
       </div>
 
       <Modal
@@ -142,12 +133,6 @@ export default function Doctors() {
                   <dd>{active.languages.join(' · ')}</dd>
                 </div>
               </dl>
-
-              <p className="doctor-modal__note">
-                <Info size={15} strokeWidth={1.5} aria-hidden="true" />
-                This profile is illustrative sample content. Add only verified
-                qualifications and experience in the final website.
-              </p>
 
               <div className="doctor-modal__actions">
                 <button

@@ -246,7 +246,7 @@ address {
 
 .section {
   position: relative;
-  padding-block: clamp(4.75rem, 9vw, 8.5rem);
+  padding-block: clamp(3.25rem, 6vw, 5.5rem);
 }
 
 .section-heading {
@@ -863,6 +863,10 @@ address {
 @media (max-width: 720px) {
   :root {
     --gutter: clamp(24px, 7.5vw, 60px);
+  }
+
+  .section {
+    padding-block: 3rem;
   }
 
   .form-grid {

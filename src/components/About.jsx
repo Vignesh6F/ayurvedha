@@ -6,18 +6,23 @@ import { LeafBranch } from './Decor.jsx';
 const pillars = [
   {
     icon: MessagesSquare,
-    title: 'Begin with listening',
-    text: 'A considered conversation about your routines, concerns and goals — without rushing to a conclusion.',
+    title: 'Noi Naadi',
+    text: 'Diagnose the exact nature of the illness through its clinical signs and symptoms.',
   },
   {
     icon: Sprout,
-    title: 'See the whole person',
-    text: 'Traditional Siddha assessment looks at the relationship between body, mind, season and daily life.',
+    title: 'Noi Mudhal Naadi',
+    text: 'Trace the root cause, including diet, lifestyle, environment and underlying imbalances.',
   },
   {
     icon: Leaf,
-    title: 'Offer practical guidance',
-    text: 'A few realistic steps that fit your life are more useful than an elaborate plan you cannot sustain.',
+    title: 'Adhu Thanikkum Vaai Naadi',
+    text: 'Identify the appropriate line of treatment or remedy to pacify the condition.',
+  },
+  {
+    icon: ArrowRight,
+    title: 'Vaaippach Cheyal',
+    text: 'Administer treatment accurately, according to the patient’s constitution and the season.',
   },
 ];
 
@@ -29,8 +34,8 @@ export default function About() {
           <div className="about__media-inner">
             <div className="about__image-main">
               <img
-                src="/images/about-siddha-treatment.jpg"
-                alt="A patient receiving a traditional oil therapy in a Siddha clinic"
+                src="/images/thiruvalluvar.jpg"
+                alt="thiruvalluvar, the Tamil poet and philosopher, author of the Thirukkural"
                 width={1488}
                 height={1057}
                 loading="lazy"
@@ -45,15 +50,15 @@ export default function About() {
         <div className="about__content">
           <Reveal>
             <SectionHeading
-              eyebrow="Our philosophy"
+              eyebrow="Thirukkural 948"
               title={
                 <>
-                  Ancient Wisdom.
+                  The Siddha Approach
                   <br />
-                  <em>Natural Wellness.</em>
+                  <em>Diagnose the Root Cause.</em>
                 </>
               }
-              description="Discover a holistic approach to wellbeing inspired by the traditional principles of Siddha. Our approach focuses on understanding individual needs and providing personalised care."
+              description="“Diagnose the disease, diagnose its cause, find the remedy, and administer it at the right time.”"
               align="left"
               id="about-title"
             />
@@ -61,10 +66,11 @@ export default function About() {
 
           <Reveal delay={0.08}>
             <p className="about__intro">
-              Siddha invites us to look at wellbeing as a whole: how we rest,
-              what we eat, how we move and how we meet the demands of daily
-              life. Our role is to listen carefully, explain the tradition
-              clearly and help you find a rhythm that feels sustainable.
+              From the chapter Marundhu (Medicine), Thiruvalluvar outlines a
+              four-step clinical approach that structures Siddha pathology as
+              Noi Naadal and Noi Mudhal Naadal. Rather than merely suppressing
+              symptoms, Siddha physicians consider the three humors — Vali,
+              Azhal and Iyam — and the 96 basic principles of Thathuvam.
             </p>
           </Reveal>
 
@@ -94,18 +100,12 @@ export default function About() {
               <span className="about__quote-mark" aria-hidden="true">
                 <ArrowDownRight size={18} strokeWidth={1.4} />
               </span>
-              Wellbeing begins with balance — in rest, nourishment, movement and
-              attention.
-              <cite>Our approach to care</cite>
+              Envagai Thervu: Naadi, Sparisam, Naa, Niram, Mozhi, Vizhi,
+              Malam and Moothiram guide the assessment of each individual.
+              <cite>Traditional Siddha diagnostic examinations</cite>
             </blockquote>
           </Reveal>
 
-          <Reveal delay={0.26}>
-            <a className="link-arrow" href="#treatments">
-              Learn more about the wisdom of Siddha
-              <ArrowRight size={16} aria-hidden="true" />
-            </a>
-          </Reveal>
         </div>
       </div>
     </section>

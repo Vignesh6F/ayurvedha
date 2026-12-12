@@ -1,60 +1,60 @@
 import { Info } from 'lucide-react';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
-import { reports } from '../content/reports.js';
+import { successStories } from '../content/reports.js';
 
 export default function Reports() {
   return (
     <section
       className="section reports"
-      id="reports"
-      aria-labelledby="reports-title"
+      id="success-stories"
+      aria-labelledby="success-stories-title"
     >
       <div className="container">
         <Reveal>
           <SectionHeading
-            eyebrow="Patient reports"
+            eyebrow="Patient success stories"
             title={
               <>
                 Before &amp; <em>After</em>
               </>
             }
-            description="Anonymized, consented patient reports shared for general information."
-            id="reports-title"
+            description="Anonymized, consented patient success stories shared for general information."
+            id="success-stories-title"
           />
         </Reveal>
 
-        {reports.length ? (
+        {successStories.length ? (
           <div className="reports__grid">
-            {reports.map((report) => (
-              <article className="reports__group" key={report.id}>
-                <h3>{report.title}</h3>
+            {successStories.map((story) => (
+              <article className="reports__group" key={story.id}>
+                <h3>{story.title}</h3>
                 <div className="reports__cases">
-                  {report.cases.map((caseReport, caseIndex) => (
+                  {story.cases.map((caseStory, caseIndex) => (
                     <Reveal
                       className="reports__case-wrap"
-                      key={caseReport.id}
+                      key={caseStory.id}
                       delay={(caseIndex % 3) * 0.04}
                     >
                       <div className="reports__case">
-                        {report.cases.length > 1 ? (
+                        {story.cases.length > 1 ? (
                           <h4>Case {String(caseIndex + 1).padStart(2, '0')}</h4>
                         ) : null}
                         <div className="reports__pair">
                           <figure className="reports__figure">
                             <img
-                              src={caseReport.before}
-                              alt={`${report.title} before`}
+                              src={caseStory.before}
+                              alt={`${story.title} before`}
                               loading="lazy"
                               decoding="async"
                             />
                             <figcaption>Before</figcaption>
                           </figure>
                           <figure className="reports__figure">
-                            {caseReport.after ? (
+                            {caseStory.after ? (
                               <img
-                                src={caseReport.after}
-                                alt={`${report.title} after`}
+                                src={caseStory.after}
+                                alt={`${story.title} after`}
                                 loading="lazy"
                                 decoding="async"
                               />
@@ -77,7 +77,7 @@ export default function Reports() {
             ))}
           </div>
         ) : (
-          <p className="reports__empty">Patient reports will appear here.</p>
+          <p className="reports__empty">Patient success stories will appear here.</p>
         )}
 
         <Reveal className="reports__note">

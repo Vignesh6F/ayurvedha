@@ -14,7 +14,7 @@ export const doctors = [
     imageAlt: 'Doctor seated at a desk in a clinic',
     tagline: 'A measured, listening-led approach to everyday wellbeing.',
     bio: 'Dr. Iswarya’s profile is a placeholder for the clinic’s verified practitioner information. Her approach is shown here as an example of how the clinic might present a doctor: attentive, practical and grounded in traditional Siddha principles.',
-    focus: ['Lifestyle guidance', 'Daily routines', 'Women’s wellbeing'],
-    languages: ['English', 'Malayalam'],
+    focus: ['Lifestyle guidance', 'Daily routines', 'Women’s wellbeing', 'Male and female infertility'],
+    languages: ['English', 'Tamil'],
   },
 ];

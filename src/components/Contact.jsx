@@ -75,7 +75,6 @@ export default function Contact() {
               <div>
                 <h3>Email</h3>
                 <a href={`mailto:${clinic.email}`}>{clinic.email}</a>
-                <p className="contact__hint">Email address is a placeholder.</p>
               </div>
             </div>
 
