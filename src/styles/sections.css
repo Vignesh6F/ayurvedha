@@ -725,10 +725,11 @@
 }
 
 .about__tamil {
-  color: var(--forest-deep);
+  color: #4C2C0F;
   font-family: var(--font-serif);
   font-size: 1.08rem;
   line-height: 1.65;
+  text-align: center;
 }
 
 .about__pillars {

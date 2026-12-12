@@ -29,12 +29,12 @@ export const clinic = {
     { days: 'Monday – Saturday', time: '10:00 am – 2:00 pm, 5:00 pm – 9:00 pm' },
     { days: 'Sunday', time: 'Holiday' },
   ],
-  // social: [
-  //   { label: 'Instagram', href: 'https://www.instagram.com/', icon: 'instagram' },
-  //   { label: 'Facebook', href: 'https://www.facebook.com/', icon: 'facebook' },
-  //   { label: 'YouTube', href: 'https://www.youtube.com/', icon: 'youtube' },
-  //   { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
-  // ],
+  social: [
+    { label: 'Instagram', href: 'https://www.instagram.com/doctoriswarya?gwpx=b3ppY2F0MHk3Y2Vn', icon: 'instagram' },
+    // { label: 'Facebook', href: 'https://www.facebook.com/', icon: 'facebook' },
+    { label: 'YouTube', href: 'https://www.youtube.com/@Dr.Iswarya', icon: 'youtube' },
+    // { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
+  ],
   url: 'https://ishwaryasiddha.example',
 };
 

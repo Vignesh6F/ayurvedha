@@ -222,7 +222,7 @@ export default function Header() {
                     {clinic.address.city} - {clinic.address.postalCode}
                   </p>
                 </div>
-                {/* <div className="mobile-menu__socials">
+                <div className="mobile-menu__socials">
                   {clinic.social.map((social) => (
                     <a
                       key={social.label}
@@ -234,7 +234,7 @@ export default function Header() {
                       <SocialIcon name={social.icon} size={17} />
                     </a>
                   ))}
-                </div> */}
+                </div>
               </div>
             </div>
           </motion.div>

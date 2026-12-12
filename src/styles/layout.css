@@ -36,8 +36,9 @@
   font-family: var(--font-serif);
   font-size: 1.64rem;
   font-weight: 500;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.12em;
   line-height: 1;
+  text-transform: uppercase;
 }
 
 .logo__tagline {

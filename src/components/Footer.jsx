@@ -19,7 +19,7 @@ export default function Footer() {
               <Logo tone="light" />
             </Link>
             <p>{clinic.description}</p>
-            {/* <div className="footer__socials" aria-label="Social media (placeholder links)">
+            <div className="footer__socials" aria-label="Social media (placeholder links)">
               {clinic.social.map((social) => (
                 <a
                   key={social.label}
@@ -31,7 +31,7 @@ export default function Footer() {
                   <SocialIcon name={social.icon} size={17} />
                 </a>
               ))}
-            </div> */}
+            </div>
           </div>
 
           <nav className="footer__col" aria-labelledby="footer-explore">
