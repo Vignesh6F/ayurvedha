@@ -65,10 +65,6 @@ export default function Testimonials() {
                     <strong>{testimonial.name}</strong>
                     <small>{testimonial.location}</small>
                   </span>
-                  <span className="sample-chip sample-chip--inline">
-                    <Info size={10} strokeWidth={1.7} aria-hidden="true" />
-                    Sample review
-                  </span>
                 </figcaption>
               </figure>
             </Reveal>

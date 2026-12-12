@@ -21,7 +21,7 @@ const numberedCases = (folder, count) =>
 export const successStories = [
   {
     id: 'adenomyosis',
-    title: 'Adenomyosis',
+    title: 'Adenomyosis / fibroid uterus success story',
     cases: [
       casePair(
         'adenomyosis',
@@ -32,8 +32,13 @@ export const successStories = [
     ],
   },
   {
+    id: 'fallopian-tube-block',
+    title: 'Fallopian tube block success story',
+    cases: numberedCases('fallopian tube block', 1),
+  },
+  {
     id: 'chocolate-cyst',
-    title: 'Chocolate cyst',
+    title: 'Chocolate cyst / endometriosis success story',
     cases: [
       casePair(
         'chocolate cyst',
@@ -50,36 +55,26 @@ export const successStories = [
     ],
   },
   {
-    id: 'fallopian-tube-block',
-    title: 'Fallopian tube block',
-    cases: numberedCases('fallopian tube block', 1),
-  },
-  {
-    id: 'jaundice',
-    title: 'Jaundice',
-    cases: [
-      casePair('jaundice', 'case-01', 'case-01-before.jpeg', null),
-    ],
-  },
-  {
     id: 'low-amh',
-    title: 'Low AMH',
+    title: 'Low AMH success story',
     cases: numberedCases('low amh', 2),
   },
   {
-    id: 'male-infertility',
-    title: 'Male infertility',
-    cases: numberedCases('male infertility', 10),
-  },
-  {
     id: 'pcod',
-    title: 'PCOD',
+    title: 'PCOD success story',
     cases: numberedCases('pcod', 1),
   },
   {
-    id: 'sperm-count',
-    title: 'Sperm count',
-    cases: numberedCases('sperm count', 1),
+    id: 'jaundice',
+    title: 'Jaundice success story',
+    cases: [
+      casePair('jaundice', 'case-01', 'case-01-before.jpeg'),
+    ],
+  },
+  {
+    id: 'male-infertility',
+    title: 'Male infertility(Azoospermia / Low sperm count) success story',
+    cases: numberedCases('male infertility', 10),
   },
 ];
 

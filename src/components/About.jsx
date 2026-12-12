@@ -34,7 +34,7 @@ export default function About() {
           <div className="about__media-inner">
             <div className="about__image-main">
               <img
-                src="/images/thiruvalluvar.jpg"
+                src="/images/thiruvalluvar.jpeg"
                 alt="thiruvalluvar, the Tamil poet and philosopher, author of the Thirukkural"
                 width={1488}
                 height={1057}

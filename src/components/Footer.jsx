@@ -101,11 +101,6 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="footer__disclaimer">
-          <p>{clinic.disclaimer}</p>
-          <p>{clinic.placeholderNote}</p>
-        </div>
-
         <div className="footer__bottom">
           <p>
             © {year} {clinic.name}. All rights reserved.

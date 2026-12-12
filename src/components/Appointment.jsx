@@ -565,14 +565,7 @@ export default function Appointment() {
               </p>
             </div>
 
-            {!isBookingConnected ? (
-              <p className="booking-form__demo-note">
-                <Info size={13} strokeWidth={1.5} aria-hidden="true" />
-                Demo build: online submission is disabled until the clinic
-                connects a booking endpoint. The WhatsApp option below will
-                still work once a clinic number is added.
-              </p>
-            ) : null}
+  
 
             <div aria-live="polite" aria-atomic="true">
               {status ? (

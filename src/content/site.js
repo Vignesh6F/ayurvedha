@@ -42,10 +42,6 @@ export const clinic = {
   //   { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: 'linkedin' },
   // ],
   url: 'https://ishwaryasiddha.example',
-  disclaimer:
-    'Siddha care offered here is complementary and is not a substitute for medical diagnosis, emergency care or treatment for any condition. Always consult a qualified medical professional for health concerns.',
-  placeholderNote:
-    'Practitioner profiles, reviews and photographs must be verified before launch.',
 };
 
 export const navLinks = [

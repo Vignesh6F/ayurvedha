@@ -27,7 +27,10 @@ export default function Reports() {
         {successStories.length ? (
           <div className="reports__grid">
             {successStories.map((story) => (
-              <article className="reports__group" key={story.id}>
+              <article
+                className={`reports__group ${story.id === 'male-infertility' ? 'reports__group--male-infertility' : ''}`.trim()}
+                key={story.id}
+              >
                 <h3>{story.title}</h3>
                 <div className="reports__cases">
                   {story.cases.map((caseStory, caseIndex) => (
@@ -40,35 +43,37 @@ export default function Reports() {
                         {story.cases.length > 1 ? (
                           <h4>Case {String(caseIndex + 1).padStart(2, '0')}</h4>
                         ) : null}
-                        <div className="reports__pair">
-                          <figure className="reports__figure">
-                            <img
-                              src={caseStory.before}
-                              alt={`${story.title} before`}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                            <figcaption>Before</figcaption>
-                          </figure>
-                          <figure className="reports__figure">
-                            {caseStory.after ? (
+                        {caseStory.after ? (
+                          <div className="reports__pair">
+                            <figure className="reports__figure">
+                              <img
+                                src={caseStory.before}
+                                alt={`${story.title} before`}
+                                loading="lazy"
+                                decoding="async"
+                              />
+                              <figcaption>Before</figcaption>
+                            </figure>
+                            <figure className="reports__figure">
                               <img
                                 src={caseStory.after}
                                 alt={`${story.title} after`}
                                 loading="lazy"
                                 decoding="async"
                               />
-                            ) : (
-                              <div
-                                className="reports__image-placeholder"
-                                aria-label="After image not uploaded"
-                              >
-                                After image not uploaded
-                              </div>
-                            )}
-                            <figcaption>After</figcaption>
+                              <figcaption>After</figcaption>
+                            </figure>
+                          </div>
+                        ) : (
+                          <figure className="reports__figure reports__figure--single">
+                            <img
+                              src={caseStory.before}
+                              alt={story.title}
+                              loading="lazy"
+                              decoding="async"
+                            />
                           </figure>
-                        </div>
+                        )}
                       </div>
                     </Reveal>
                   ))}

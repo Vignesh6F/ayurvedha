@@ -3,15 +3,6 @@
  */
 export const galleryItems = [
   {
-    id: 'clinic-video',
-    type: 'video',
-    src: `/gallery-images/${encodeURIComponent('WhatsApp Video 2026-12-10 at 7.52.22 PM.mp4')}`,
-    title: 'Clinic video',
-    caption: 'Video shared by the clinic',
-    alt: 'Clinic video',
-    disclaimer: 'Clinic gallery video',
-  },
-  {
     id: 'gallery-34012',
     src: `/gallery-images/${encodeURIComponent('WhatsApp Image 2026-12-11 at 3.40.12 PM.jpeg')}`,
     width: 960,
