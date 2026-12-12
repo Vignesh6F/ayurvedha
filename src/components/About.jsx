@@ -1,30 +1,6 @@
-import { ArrowDownRight, ArrowRight, Leaf, MessagesSquare, Sprout } from 'lucide-react';
 import Reveal from './Reveal.jsx';
 import SectionHeading from './SectionHeading.jsx';
 import { LeafBranch } from './Decor.jsx';
-
-const pillars = [
-  {
-    icon: MessagesSquare,
-    title: 'Noi Naadi',
-    text: 'Diagnose the exact nature of the illness through its clinical signs and symptoms.',
-  },
-  {
-    icon: Sprout,
-    title: 'Noi Mudhal Naadi',
-    text: 'Trace the root cause, including diet, lifestyle, environment and underlying imbalances.',
-  },
-  {
-    icon: Leaf,
-    title: 'Adhu Thanikkum Vaai Naadi',
-    text: 'Identify the appropriate line of treatment or remedy to pacify the condition.',
-  },
-  {
-    icon: ArrowRight,
-    title: 'Vaaippach Cheyal',
-    text: 'Administer treatment accurately, according to the patient’s constitution and the season.',
-  },
-];
 
 export default function About() {
   return (
@@ -50,60 +26,38 @@ export default function About() {
         <div className="about__content">
           <Reveal>
             <SectionHeading
-              eyebrow="Thirukkural 948"
-              title={
-                <>
-                  The Siddha Approach
-                  <br />
-                  <em>Diagnose the Root Cause.</em>
-                </>
-              }
-              description="“Diagnose the disease, diagnose its cause, find the remedy, and administer it at the right time.”"
+              eyebrow="Thirukkural"
+              title={<>Thirukkural <em>948</em></>}
+              description={'Thirukkural 948 ("நோய்நாடி நோய்முதல் நாடி...") serves as the foundational diagnostic principle in Siddha medicine, defining its pathology branch known as Noi Naadal and Noi Mudhal Naadal.'}
               align="left"
               id="about-title"
             />
           </Reveal>
 
           <Reveal delay={0.08}>
-            <p className="about__intro">
-              From the chapter Marundhu (Medicine), Thiruvalluvar outlines a
-              four-step clinical approach that structures Siddha pathology as
-              Noi Naadal and Noi Mudhal Naadal. Rather than merely suppressing
-              symptoms, Siddha physicians consider the three humors — Vali,
-              Azhal and Iyam — and the 96 basic principles of Thathuvam.
-            </p>
-          </Reveal>
+            <div className="about__article">
+              <h3>The Thirukkural Verse (Kural 948)</h3>
+              <p>From the chapter Marundhu (Medicine), Thiruvalluvar outlines a four-step clinical approach:</p>
+              <p className="about__tamil">
+                நோய்நாடி நோய்முதல் நாடி அதுதணிக்கும்<br />
+                வாய்நாடி வாய்ப்பச் செயல்.
+              </p>
+              <p>(Noi naadi noi mudhal naadi adhu thanikkum / Vaai naadi vaaippach cheyal)</p>
+              <ul>
+                <li><strong>Noi Naadi (நோய் நாடி).</strong> Diagnose the exact nature of the illness through its clinical signs and symptoms.</li>
+                <li><strong>Noi Mudhal Naadi (நோய் முதல் நாடி).</strong> Trace the root cause (etiology) of the disease, such as diet, lifestyle, or environmental factors.</li>
+                <li><strong>Adhu Thanikkum Vaai Naadi (அது தணிக்கும் வாய் நாடி).</strong> Identify the appropriate line of treatment or remedy to pacify the condition.</li>
+                <li><strong>Vaaippach Cheyal (வாய்ப்பச் செயல்).</strong> Administer the treatment accurately and suitably according to the patient&apos;s body constitution without error.</li>
+              </ul>
 
-          <div className="about__pillars">
-            {pillars.map((pillar, index) => {
-              const Icon = pillar.icon;
-              return (
-                <Reveal
-                  key={pillar.title}
-                  className="about__pillar"
-                  delay={0.1 + index * 0.07}
-                >
-                  <span className="about__pillar-icon" aria-hidden="true">
-                    <Icon size={19} strokeWidth={1.35} />
-                  </span>
-                  <div>
-                    <h3>{pillar.title}</h3>
-                    <p>{pillar.text}</p>
-                  </div>
-                </Reveal>
-              );
-            })}
-          </div>
-
-          <Reveal delay={0.2}>
-            <blockquote className="about__quote">
-              <span className="about__quote-mark" aria-hidden="true">
-                <ArrowDownRight size={18} strokeWidth={1.4} />
-              </span>
-              Envagai Thervu: Naadi, Sparisam, Naa, Niram, Mozhi, Vizhi,
-              Malam and Moothiram guide the assessment of each individual.
-              <cite>Traditional Siddha diagnostic examinations</cite>
-            </blockquote>
+              <h3>Role in Siddha Medicine</h3>
+              <p>In academic and clinical Siddha medicine—such as the curriculum at the National Institute of Siddha—this couplet directly names and structures the department of pathology (Noi Naadal and Noi Mudhal Naadal):</p>
+              <ul>
+                <li><strong>Root-Cause Focus.</strong> Siddha physicians avoid merely suppressing symptoms; they use Noi Mudhal Naadal to find underlying imbalances in the three humors (Uyir Thathukkal: Vali, Azhal, Iyam) and the 96 basic principles (Thathuvam).</li>
+                <li><strong>Diagnostic Methods (Envagai Thervu).</strong> To fulfill Noi Naadi, Siddha relies on eight primary diagnostic examinations: Naadi (pulse reading), Sparisam (palpation/touch), Naa (tongue), Niram (color), Mozhi (voice/speech), Vizhi (eyes), Malam (stool), and Moothiram (urine).</li>
+                <li><strong>Individualized Care.</strong> The final step (Vaaippach Cheyal) requires tailoring herbal, mineral, or dietary therapies (Pathiyam) specifically to the patient&apos;s Udal Iyal (body constitution) and the current season.</li>
+              </ul>
+            </div>
           </Reveal>
 
         </div>

@@ -112,25 +112,6 @@ export default function Contact() {
             </div>
           </Reveal>
 
-          <Reveal className="contact__map" delay={0.08}>
-            <iframe
-              src={clinic.map.embedUrl}
-              title="Map showing Iswarya Siddha Clinic in Madurai, Tamil Nadu"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-            <div className="contact__map-bar">
-              <div>
-                <span>Iswarya Siddha Clinic</span>
-                <small>{clinic.map.label}</small>
-              </div>
-              <a href={clinic.map.link} target="_blank" rel="noreferrer">
-                Open in Maps
-                <ArrowRight size={13} aria-hidden="true" />
-              </a>
-            </div>
-          </Reveal>
         </div>
       </div>
     </section>

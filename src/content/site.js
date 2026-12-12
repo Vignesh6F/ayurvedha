@@ -29,12 +29,6 @@ export const clinic = {
     { days: 'Monday – Saturday', time: '10:00 am – 2:00 pm, 5:00 pm – 9:00 pm' },
     { days: 'Sunday', time: 'Holiday' },
   ],
-  map: {
-    embedUrl:
-      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.8652132132966!2d78.1435346!3d9.945170899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c500463d6fdf%3A0x8f09eff59fa9ca2e!2sISWARYA%20SIDDHA%20CLINIC%20(Azoospermia%20PCOD%20Skin%20disease%20kidney%20stone%20specialist%20and%20all%20general)!5e0!3m2!1sen!2sin!4v1796895411966!5m2!1sen!2sin',
-    link: 'https://www.google.com/maps/search/?api=1&query=9.9451709%2C78.1435346',
-    label: '58, Alagarkovil Main Road, K. Pudur, Madurai',
-  },
   // social: [
   //   { label: 'Instagram', href: 'https://www.instagram.com/', icon: 'instagram' },
   //   { label: 'Facebook', href: 'https://www.facebook.com/', icon: 'facebook' },

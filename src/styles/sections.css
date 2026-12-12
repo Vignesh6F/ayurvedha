@@ -683,6 +683,54 @@
   line-height: 1.85;
 }
 
+.about__article {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.78;
+}
+
+.about__article h3 {
+  margin: 1.25rem 0 0.65rem;
+  color: var(--forest-deep);
+  font-size: 1.15rem;
+}
+
+.about__article h3:first-child {
+  margin-top: 0;
+}
+
+.about__article p {
+  margin: 0 0 0.75rem;
+}
+
+.about__article ul {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.75rem 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.about__article li {
+  position: relative;
+  padding-left: 1.15rem;
+}
+
+.about__article li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--gold-ink);
+}
+
+.about__tamil {
+  color: var(--forest-deep);
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.65;
+}
+
 .about__pillars {
   display: grid;
   border-top: 1px solid var(--line);
@@ -2897,16 +2945,20 @@
 
 .contact__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(1.5rem, 3vw, 2.5rem);
   margin-top: clamp(2.5rem, 5vw, 4rem);
 }
 
 .contact__card {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.5rem, 4vw, 3rem);
   gap: 1.5rem;
+  width: 100%;
+  max-width: 900px;
   min-width: 0;
+  margin-inline: auto;
   padding: clamp(1.5rem, 3vw, 2.4rem);
   border: 1px solid var(--line);
   border-radius: 2px;
@@ -2917,6 +2969,7 @@
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 1rem;
+  align-self: start;
 }
 
 .contact__item > div {
@@ -2999,6 +3052,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
+  grid-column: 1 / -1;
   margin-top: 0.25rem;
   padding-top: 1.35rem;
   border-top: 1px solid var(--line);
@@ -3018,73 +3072,6 @@
   font-size: 0.64rem;
 }
 
-.contact__map {
-  position: relative;
-  min-width: 0;
-  min-height: 460px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  background: var(--ivory-deep);
-}
-
-.contact__map iframe {
-  width: 100%;
-  max-width: 100%;
-  height: 100%;
-  min-height: 460px;
-  border: 0;
-  filter: saturate(0.72) contrast(0.98) sepia(0.08);
-}
-
-.contact__map-bar {
-  position: absolute;
-  inset-inline: 0;
-  bottom: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  padding: 1rem 1.15rem;
-  background: rgba(15, 36, 27, 0.92);
-  color: var(--ivory);
-  backdrop-filter: blur(8px);
-}
-
-.contact__map-bar span {
-  display: block;
-  font-family: var(--font-serif);
-  font-size: 1rem;
-  line-height: 1.3;
-}
-
-.contact__map-bar small {
-  display: block;
-  margin-top: 0.15rem;
-  color: rgba(247, 244, 235, 0.5);
-  font-size: 0.6rem;
-  line-height: 1.5;
-}
-
-.contact__map-bar a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--gold-light);
-  font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-  transition:
-    color 0.25s var(--ease),
-    gap 0.25s var(--ease);
-}
-
-.contact__map-bar a:hover {
-  color: var(--ivory);
-  gap: 0.65rem;
-}
 
 /* --------------------------------------------------------------------------
    Responsive sections
@@ -3196,14 +3183,6 @@
 
   .contact__grid {
     grid-template-columns: 1fr;
-  }
-
-  .contact__map {
-    min-height: 380px;
-  }
-
-  .contact__map iframe {
-    min-height: 380px;
   }
 
   .wellness__feature {
@@ -3387,11 +3366,6 @@
     grid-template-columns: 1fr;
   }
 
-  .contact__map,
-  .contact__map iframe {
-    min-height: 330px;
-  }
-
   .booking-form__submit {
     flex-direction: column;
     align-items: flex-start;
@@ -3474,10 +3448,6 @@
     padding-inline: 0.75rem;
   }
 
-  .contact__map-bar {
-    flex-direction: column;
-    align-items: flex-start;
-  }
 }
 
 /* Condition-grid breakpoints (kept last so they win over the shared
@@ -3498,6 +3468,14 @@
 @media (max-width: 560px) {
   .reports__group--male-infertility .reports__cases {
     grid-template-columns: 1fr;
+  }
+
+  .contact__card {
+    grid-template-columns: 1fr;
+  }
+
+  .contact__actions {
+    grid-column: 1;
   }
 
   .treatments__grid.treatments__grid--conditions {
