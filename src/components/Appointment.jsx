@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   Clock3,
   Copy,
+  ChevronDown,
   Info,
   Loader2,
   MessageCircle,
@@ -21,7 +22,7 @@ import {
   buildAppointmentMessage,
   formatDateLabel,
   formatTimeLabel,
-  isBookingConnected,
+  openAppointmentWhatsApp,
   submitAppointment,
   TIME_SLOTS,
 } from '../lib/appointments.js';
@@ -175,17 +176,8 @@ export default function Appointment() {
     }
 
     lastAttemptRef.current = { fingerprint, at: now };
+    openAppointmentWhatsApp(payload);
 
-    if (!isBookingConnected) {
-      setStatus({
-        type: 'demo',
-        title: 'Online booking is not connected yet',
-        message:
-          'Your request has been prepared but nothing has been sent to the clinic. Use WhatsApp or call us to complete your enquiry.',
-        payload,
-      });
-      return;
-    }
 
     setIsSubmitting(true);
     setStatus(null);
@@ -392,26 +384,34 @@ export default function Appointment() {
 
               <div className={`field ${fieldError('treatment') ? 'has-error' : ''}`}>
                 <label htmlFor="treatment">Preferred treatment / concern *</label>
-                <select
-                  id="treatment"
-                  name="treatment"
-                  value={values.treatment}
-                  onChange={handleChange('treatment')}
-                  onBlur={handleBlur('treatment')}
-                  aria-invalid={Boolean(fieldError('treatment'))}
-                  aria-describedby={describedBy('treatment')}
-                  required
-                >
-                  <option value="">Select a treatment / concern</option>
-                  {treatments.map((treatment) => (
-                    <option key={treatment.slug} value={treatment.name}>
-                      {treatment.name}
+                <div className="field__select-wrap">
+                  <select
+                    id="treatment"
+                    name="treatment"
+                    value={values.treatment}
+                    onChange={handleChange('treatment')}
+                    onBlur={handleBlur('treatment')}
+                    aria-invalid={Boolean(fieldError('treatment'))}
+                    aria-describedby={describedBy('treatment')}
+                    required
+                  >
+                    <option value="">Select a treatment / concern</option>
+                    {treatments.map((treatment) => (
+                      <option key={treatment.slug} value={treatment.name}>
+                        {treatment.name}
+                      </option>
+                    ))}
+                    <option value="General wellness consultation">
+                      General wellness consultation
                     </option>
-                  ))}
-                  <option value="General wellness consultation">
-                    General wellness consultation
-                  </option>
-                </select>
+                  </select>
+                  <ChevronDown
+                    className="field__select-icon"
+                    size={16}
+                    strokeWidth={1.6}
+                    aria-hidden="true"
+                  />
+                </div>
                 {fieldError('treatment') ? (
                   <span className="field__error" id="treatment-error">
                     {fieldError('treatment')}
@@ -443,23 +443,31 @@ export default function Appointment() {
 
               <div className={`field ${fieldError('time') ? 'has-error' : ''}`}>
                 <label htmlFor="time">Preferred time *</label>
-                <select
-                  id="time"
-                  name="time"
-                  value={values.time}
-                  onChange={handleChange('time')}
-                  onBlur={handleBlur('time')}
-                  aria-invalid={Boolean(fieldError('time'))}
-                  aria-describedby={describedBy('time')}
-                  required
-                >
-                  <option value="">Select a time</option>
-                  {TIME_SLOTS.map((slot) => (
-                    <option key={slot} value={slot}>
-                      {formatTimeLabel(slot)}
-                    </option>
-                  ))}
-                </select>
+                <div className="field__select-wrap">
+                  <select
+                    id="time"
+                    name="time"
+                    value={values.time}
+                    onChange={handleChange('time')}
+                    onBlur={handleBlur('time')}
+                    aria-invalid={Boolean(fieldError('time'))}
+                    aria-describedby={describedBy('time')}
+                    required
+                  >
+                    <option value="">Select a time</option>
+                    {TIME_SLOTS.map((slot) => (
+                      <option key={slot} value={slot}>
+                        {formatTimeLabel(slot)}
+                      </option>
+                    ))}
+                  </select>
+                  <ChevronDown
+                    className="field__select-icon"
+                    size={16}
+                    strokeWidth={1.6}
+                    aria-hidden="true"
+                  />
+                </div>
                 {fieldError('time') ? (
                   <span className="field__error" id="time-error">
                     {fieldError('time')}
@@ -627,7 +635,7 @@ export default function Appointment() {
                         </button>
                       </div>
                       <p className="form-status__fineprint">
-                        Demo mode — no appointment has been created or sent.
+                        No backend appointment was created. Send the WhatsApp message to notify the clinic.
                       </p>
                     </>
                   ) : null}

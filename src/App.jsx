@@ -35,19 +35,54 @@ function ScrollManager() {
       });
     };
 
+    const handleSectionLink = (event) => {
+      const link = event.target.closest('a[href^="#"]');
+      if (!link) return;
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      const id = link.getAttribute('href')?.slice(1);
+      const element = id ? document.getElementById(id) : null;
+      if (!element) return;
+
+      event.preventDefault();
+      element.scrollIntoView({
+        behavior: prefersReduced ? 'auto' : 'smooth',
+        block: 'start',
+      });
+      window.history.replaceState(
+        null,
+        '',
+        `${window.location.pathname}${window.location.search}`,
+      );
+    };
+
+    document.addEventListener('click', handleSectionLink);
+
     if (location.state?.scrollTo) {
       const id = location.state.scrollTo;
       const timer = window.setTimeout(() => scrollToId(id), 60);
-      return () => window.clearTimeout(timer);
+      return () => {
+        window.clearTimeout(timer);
+        document.removeEventListener('click', handleSectionLink);
+      };
     }
 
     if (location.hash) {
       const id = location.hash.replace('#', '');
       const timer = window.setTimeout(() => scrollToId(id), 60);
-      return () => window.clearTimeout(timer);
+      window.history.replaceState(
+        null,
+        '',
+        `${window.location.pathname}${window.location.search}`,
+      );
+      return () => {
+        window.clearTimeout(timer);
+        document.removeEventListener('click', handleSectionLink);
+      };
     }
 
     jumpToTop();
+    return () => document.removeEventListener('click', handleSectionLink);
   }, [location.pathname, location.hash, location.key, location.state]);
 
   return null;

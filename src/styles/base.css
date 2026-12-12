@@ -550,14 +550,35 @@ address {
 .field select {
   cursor: pointer;
   appearance: none;
-  background-image: linear-gradient(45deg, transparent 50%, var(--forest) 50%),
-    linear-gradient(135deg, var(--forest) 50%, transparent 50%);
-  background-position:
-    calc(100% - 18px) calc(50% - 2px),
-    calc(100% - 13px) calc(50% - 2px);
-  background-size: 5px 5px, 5px 5px;
-  background-repeat: no-repeat;
   padding-right: 2.4rem;
+}
+
+.field__select-wrap {
+  position: relative;
+  min-width: 0;
+}
+
+.field__select-icon {
+  position: absolute;
+  top: 50%;
+  right: 0.95rem;
+  color: var(--gold-ink);
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition:
+    color 0.25s var(--ease),
+    transform 0.25s var(--ease);
+}
+
+.field__select-wrap:focus-within .field__select-icon {
+  color: var(--forest);
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.field select option {
+  padding: 0.65rem;
+  background: #fffdf8;
+  color: var(--ink);
 }
 
 .field input::placeholder,

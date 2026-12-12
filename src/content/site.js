@@ -24,7 +24,7 @@ export const clinic = {
   email: 'iswaryamd@gmail.com',
   whatsappNumber: '919994105509',
   whatsappMessage:
-    'Namaste, I would like to enquire about a Siddha consultation at Iswarya Siddha Clinic.',
+    'Hi, I would like to enquire about a Siddha consultation at Iswarya Siddha Clinic.',
   hours: [
     { days: 'Monday – Saturday', time: '10:00 am – 2:00 pm, 5:00 pm – 9:00 pm' },
     { days: 'Sunday', time: 'Holiday' },

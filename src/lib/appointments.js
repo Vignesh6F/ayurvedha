@@ -64,7 +64,7 @@ export function formatDateLabel(value) {
 
 export function buildAppointmentMessage(values) {
   const lines = [
-    `Namaste ${clinic.name}, I would like to request an appointment.`,
+    `Hi ${clinic.name} clinic, I would like to request an appointment.`,
     '',
     `Name: ${values.name}`,
     `Mobile: ${values.phone}`,
@@ -86,6 +86,15 @@ export function appointmentWhatsAppUrl(values) {
   return `https://wa.me/${clinic.whatsappNumber}?text=${encodeURIComponent(
     buildAppointmentMessage(values),
   )}`;
+}
+
+export function openAppointmentWhatsApp(values) {
+  const opened = window.open(
+    appointmentWhatsAppUrl(values),
+    '_blank',
+    'noopener,noreferrer',
+  );
+  return opened !== null;
 }
 
 export async function submitAppointment(payload) {
