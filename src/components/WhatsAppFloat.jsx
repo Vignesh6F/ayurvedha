@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { whatsappUrl } from '../content/site.js';
 
-function WhatsAppGlyph({ size = 22 }) {
+function WhatsAppGlyph({ size = 26 }) {
   return (
     <svg
       viewBox="0 0 24 24"

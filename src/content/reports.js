@@ -57,7 +57,7 @@ export const successStories = [
   {
     id: 'low-amh',
     title: 'Low AMH success story',
-    cases: numberedCases('low amh', 2),
+    cases: numberedCases('low amh', 1),
   },
   {
     id: 'pcod',
@@ -74,7 +74,7 @@ export const successStories = [
   {
     id: 'male-infertility',
     title: 'Male infertility(Azoospermia / Low sperm count) success story',
-    cases: numberedCases('male infertility', 13),
+    cases: numberedCases('male infertility', 14),
   },
 ];
 

@@ -8,6 +8,7 @@ import TermsPage from './pages/TermsPage.jsx';
 import CreditsPage from './pages/CreditsPage.jsx';
 import NotFoundPage from './pages/NotFoundPage.jsx';
 import WhatsAppFloat from './components/WhatsAppFloat.jsx';
+import SocialFloat from './components/SocialFloat.jsx';
 import { BookingProvider } from './context/BookingContext.jsx';
 
 function ScrollManager() {
@@ -106,6 +107,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <SocialFloat />
       <WhatsAppFloat />
     </BookingProvider>
   );

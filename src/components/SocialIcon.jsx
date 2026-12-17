@@ -13,7 +13,7 @@ const paths = {
   youtube: (
     <>
       <rect x="1.8" y="5" width="20.4" height="14" rx="4" fill="#FF0000" stroke="none" />
-      <path d="m10 9.2 5.8 3-5.8 3.2v-6.2Z" fill="#fff" stroke="none" />
+      <path d="m9 6.8 9.4 5.2L9 17.2V6.8Z" fill="#fff" stroke="none" />
     </>
   ),
   linkedin: (
