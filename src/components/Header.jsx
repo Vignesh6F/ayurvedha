@@ -229,7 +229,8 @@ export default function Header() {
                       href={social.href}
                       target="_blank"
                       rel="noreferrer"
-                      aria-label={`${social.label} (placeholder link)`}
+                      aria-label={`Follow us on ${social.label}`}
+                      title={social.label}
                     >
                       <SocialIcon name={social.icon} size={17} />
                     </a>

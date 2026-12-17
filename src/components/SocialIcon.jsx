@@ -1,9 +1,10 @@
 const paths = {
   instagram: (
     <>
-      <rect x="3.25" y="3.25" width="17.5" height="17.5" rx="5" />
-      <circle cx="12" cy="12" r="4.1" />
-      <circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none" />
+      <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="#C13584" stroke="none" />
+      <rect x="5.5" y="5.5" width="13" height="13" rx="4" fill="none" stroke="#fff" strokeWidth="1.5" />
+      <circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" strokeWidth="1.5" />
+      <circle cx="16.3" cy="7.7" r="0.9" fill="#fff" stroke="none" />
     </>
   ),
   facebook: (
@@ -11,8 +12,8 @@ const paths = {
   ),
   youtube: (
     <>
-      <rect x="2.6" y="5.6" width="18.8" height="12.8" rx="3.4" />
-      <path d="m10.4 9.5 5 2.5-5 2.5v-5Z" fill="currentColor" stroke="none" />
+      <rect x="1.8" y="5" width="20.4" height="14" rx="4" fill="#FF0000" stroke="none" />
+      <path d="m10 9.2 5.8 3-5.8 3.2v-6.2Z" fill="#fff" stroke="none" />
     </>
   ),
   linkedin: (

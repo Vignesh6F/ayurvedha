@@ -74,7 +74,7 @@ export const successStories = [
   {
     id: 'male-infertility',
     title: 'Male infertility(Azoospermia / Low sperm count) success story',
-    cases: numberedCases('male infertility', 10),
+    cases: numberedCases('male infertility', 13),
   },
 ];
 

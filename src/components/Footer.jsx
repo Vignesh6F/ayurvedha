@@ -19,18 +19,22 @@ export default function Footer() {
               <Logo tone="light" />
             </Link>
             <p>{clinic.description}</p>
-            <div className="footer__socials" aria-label="Social media (placeholder links)">
-              {clinic.social.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={`${social.label} (placeholder link)`}
-                >
-                  <SocialIcon name={social.icon} size={17} />
-                </a>
-              ))}
+            <div className="footer__social">
+              <h2 className="footer__social-heading">Follow Us On</h2>
+              <div className="footer__socials" aria-label="Social media">
+                {clinic.social.map((social) => (
+                  <a
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label={`Follow us on ${social.label}`}
+                    title={social.label}
+                  >
+                    <SocialIcon name={social.icon} size={24} />
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
 
